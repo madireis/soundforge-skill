@@ -32,7 +32,7 @@
   <a href="#visual-self-check-waveform"><strong>Waveform Verifier</strong></a> ·
   <a href="#before--after"><strong>Before / After</strong></a> ·
   <a href="#mcp-server--agent-skills"><strong>MCP &amp; Skills</strong></a> ·
-  <a href="site/index.html"><strong>Audio Showcase</strong></a>
+  <a href="https://madireis.github.io/soundforge-skill/"><strong>Audio Showcase</strong></a>
 </p>
 
 <picture>
@@ -59,7 +59,7 @@ Coding agents building indie apps, web UIs, and games either ship completely sil
 
 ```bash
 # Install locally (0 external dependencies!)
-pip install -e .
+pip install git+https://github.com/madireis/soundforge-skill.git
 
 # Check environment & list presets
 python -m soundforge doctor --json
