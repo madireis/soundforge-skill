@@ -1,0 +1,10 @@
+{
+  "name": "soundforge-skill",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure-Python DSP sound studio, mastering suite & visual waveform verifier for coding agents.",
+  "repository": "https://github.com/madireis/soundforge-skill",
+  "license": "MIT",
+  "skills": [
+    "./skills/soundforge-skill"
+  ]
+}

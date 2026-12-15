@@ -1,0 +1,19 @@
+{
+  "name": "soundforge-skill",
+  "version": "1.0.0",
+  "description": "Zero-dependency pure-Python DSP sound studio, mastering suite & visual waveform verifier for coding agents.",
+  "author": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "homepage": "https://github.com/madireis/soundforge-skill",
+  "repository": "https://github.com/madireis/soundforge-skill",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "cursor",
+    "mcp"
+  ]
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soundforge-skill"
+version = "1.0.0"
+description = "Zero-dependency local DSP sound designer, mastering suite & visual waveform verifier for AI coding agents (CLI + MCP)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "madireis" }]
+keywords = ["audio", "dsp", "sfx", "sound-design", "agent-skills", "claude-code", "codex", "cursor", "mcp", "gamedev"]
+dependencies = []
+
+[project.scripts]
+soundforge = "soundforge.cli:main"
+
+[project.urls]
+Homepage = "https://madireis.github.io/soundforge-skill/"
+Repository = "https://github.com/madireis/soundforge-skill"

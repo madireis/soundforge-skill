@@ -1,0 +1,8 @@
+---
+description: Zero-dependency pure-Python DSP sound studio, mastering suite & visual waveform verifier for coding agents.
+alwaysApply: false
+---
+
+# soundforge-skill
+
+Follow the instructions in `skills/soundforge-skill/SKILL.md` when working with soundforge-skill tasks.

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "soundforge-skill",
+  "description": "Zero-dependency pure-Python DSP sound studio, mastering suite & visual waveform verifier for coding agents.",
+  "owner": {
+    "name": "madireis",
+    "url": "https://github.com/madireis"
+  },
+  "plugins": [
+    {
+      "name": "soundforge-skill",
+      "description": "Zero-dependency pure-Python DSP sound studio, mastering suite & visual waveform verifier for coding agents.",
+      "source": "./",
+      "version": "1.0.0",
+      "category": "developer-tools"
+    }
+  ]
+}

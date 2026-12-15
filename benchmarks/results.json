@@ -1,0 +1,10 @@
+{
+  "measuredAt": "2026-12-15",
+  "python": "3.14.7",
+  "runtimeDependencies": 0,
+  "presetsCount": 12,
+  "presetsVerifiedZeroClip": 12,
+  "synthAndVerifyAll12Ms": 515.0,
+  "waveformPngRenderMs": 103.8,
+  "waveformPngKb": 9.2
+}

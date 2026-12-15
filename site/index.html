@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SoundForge — Zero-Dep Local DSP Sound Studio for Coding Agents</title>
+  <style>
+    :root { --bg:#090d16; --surface:#111827; --border:rgba(148,163,184,0.16); --text:#f8fafc; --muted:#94a3b8; --accent:#a78bfa; --cyan:#38bdf8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--text); font-family:Inter,system-ui,sans-serif; line-height:1.6; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 24px 64px; }
+    header { display:flex; justify-content:space-between; align-items:center; padding:22px 0; border-bottom:1px solid var(--border); }
+    header img { height:40px; }
+    .btn { background:var(--accent); color:#1e1b4b; font-weight:700; padding:10px 18px; border-radius:10px; text-decoration:none; font-size:14px; }
+    .hero { text-align:center; padding:56px 0 32px; }
+    h1 { font-size:clamp(34px,5.2vw,56px); font-weight:800; letter-spacing:-0.04em; line-height:1.08; }
+    .hero p { color:var(--muted); max-width:660px; margin:16px auto 28px; font-size:18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; margin:28px 0; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:18px; }
+    .card h3 { font-family:monospace; color:var(--cyan); margin-bottom:10px; font-size:15px; }
+    audio { width:100%; height:36px; }
+    .frame { margin:28px 0; border-radius:16px; overflow:hidden; border:1px solid var(--border); }
+    .frame img { width:100%; display:block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="../assets/logo-dark.svg" alt="SoundForge" />
+      <a class="btn" href="https://github.com/madireis/soundforge-skill">Star on GitHub</a>
+    </header>
+    <section class="hero">
+      <h1>Give your coding agent<br />a zero-dep local sound studio.</h1>
+      <p>Synthesize tactile UI clicks &amp; game SFX, master WAV audio, and verify waveforms locally in pure Python stdlib.</p>
+      <div class="frame"><img src="../assets/hero-dark.png" alt="SoundForge Hero" /></div>
+    </section>
+    <h2>Listen to Pure-Python Synthesized Samples</h2>
+    <div class="grid">
+      <div class="card"><h3>ui-click.wav</h3><audio controls src="../samples/ui-click.wav"></audio></div><div class="card"><h3>ui-success.wav</h3><audio controls src="../samples/ui-success.wav"></audio></div><div class="card"><h3>game-coin.wav</h3><audio controls src="../samples/game-coin.wav"></audio></div><div class="card"><h3>game-laser.wav</h3><audio controls src="../samples/game-laser.wav"></audio></div><div class="card"><h3>game-powerup.wav</h3><audio controls src="../samples/game-powerup.wav"></audio></div><div class="card"><h3>ambient-pad.wav</h3><audio controls src="../samples/ambient-pad.wav"></audio></div>
+    </div>
+    <div class="frame"><img src="../assets/waveform-sample.png" alt="Pure-Python zlib rendered waveform PNG" /></div>
+  </div>
+</body>
+</html>
