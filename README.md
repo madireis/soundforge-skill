@@ -159,6 +159,17 @@ Reproducible locally with `python benchmarks/run_bench.py` ([`benchmarks/results
 * **12/12 presets verified** with `0` clipped samples and safe `-1.0 dBFS` peak ceilings
 * **Native `900×280` waveform PNG** encoded with `zlib` in milliseconds
 
+## Try on Glama
+
+You can inspect [SoundForge on Glama](https://glama.ai/mcp/servers/@madireis/soundforge-skill) before installing locally to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
+<a href="https://glama.ai/mcp/servers/@madireis/soundforge-skill">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@madireis/soundforge-skill/badge" alt="SoundForge MCP server" />
+</a>
+
 ## License
 
 [MIT](LICENSE)
