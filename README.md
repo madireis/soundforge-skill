@@ -41,6 +41,8 @@
 </picture>
 
 </div>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-madireis-soundforge-skill-266b8271/badge.svg)](https://www.tensorblock.co/mcp/servers/github-madireis-soundforge-skill-266b8271)
+
 
 ---
 
